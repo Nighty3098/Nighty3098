@@ -10,6 +10,7 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 <a href="https://docs.google.com/document/d/1F56DLD5cfGlKVzTzlpU5TD-zoJlGTi2LhfMb9mejHe8/edit?usp=sharing" target="_blank">Resume</a>
 </samp>
 </p>
+<br />
 <details>
   <summary><a>git stats</a></summary>
   <br/><br/>
