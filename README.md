@@ -10,7 +10,6 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 <a href="https://docs.google.com/document/d/1F56DLD5cfGlKVzTzlpU5TD-zoJlGTi2LhfMb9mejHe8/edit?usp=sharing" target="_blank">Resume</a>
 </samp>
 </p>
-<h3 align="right">◿</h3>
 <details>
   <summary><a>git stats</a></summary>
   <br/><br/>
@@ -18,6 +17,8 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 <br /><br />
 <img src="https://pretty-profile.vercel.app/api/github-stats?username=Nighty3098&theme=anime&langs=true" width="90%" />
 </details>
+  
+<h3 align="right">◿</h3>
 </div>
 <br/>
 
