@@ -105,11 +105,17 @@ def main():
 
     total_bytes = sum(lang_bytes.values()) or 1
     top_languages = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)[:6]
-    lang_lines = [f"- **{lang}**: {(size / total_bytes) * 100:.1f}%" for lang, size in top_languages]
-    if not lang_lines:
-        lang_lines = ["- No language data"]
+    lang_rows = "\n".join(
+        f"| {lang} | **{(size / total_bytes) * 100:.1f}%** |" for lang, size in top_languages
+    )
+    if not lang_rows:
+        lang_rows = "| No data | **0.0%** |"
 
     stats_md = f"""<!-- START_STATS -->
+<table>
+<tr>
+<td valign="top" width="50%">
+
 ### GitHub
 
 | Metric | Value |
@@ -123,8 +129,18 @@ def main():
 | Issues (last year) | **{issues}** |
 | Closed issues (authored) | **{closed_issues}** |
 
+</td>
+<td valign="top" width="50%">
+
 ### Top languages
-{chr(10).join(lang_lines)}
+
+| Language | Share |
+| :--- | ---: |
+{lang_rows}
+
+</td>
+</tr>
+</table>
 <!-- END_STATS -->"""
 
     with open("README.md", "r", encoding="utf-8") as f:
