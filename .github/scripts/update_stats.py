@@ -126,8 +126,8 @@ def main():
         value_cell = f"<strong>{value}</strong>" if value != "" else ""
         share_cell = f"<strong>{share}</strong>" if share else ""
         rows.append(
-            f"<tr><td>{metric}</td><td align=\"right\">{value_cell}</td>"
-            f"<td>{lang}</td><td align=\"right\">{share_cell}</td></tr>"
+            f"<tr><td align=\"left\">{metric}</td><td align=\"right\">{value_cell}</td>"
+            f"<td align=\"left\">{lang}</td><td align=\"right\">{share_cell}</td></tr>"
         )
 
     stats_md = f"""<!-- START_STATS -->
