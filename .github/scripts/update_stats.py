@@ -130,7 +130,6 @@ def main():
     stats_md = f"""<!-- START_STATS -->
 ### GitHub Stats
 
-| Metric | Value | Language | Share |
 | :--- | ---: | :--- | ---: |
 {chr(10).join(rows)}
 <!-- END_STATS -->"""
