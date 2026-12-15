@@ -131,7 +131,7 @@ def main():
         )
 
     stats_md = f"""<!-- START_STATS -->
-### GitHub Stats
+GitHub Stats
 
 <table>
 {chr(10).join(rows)}
