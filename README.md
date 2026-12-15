@@ -18,6 +18,26 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 <br />
 
 <!-- START_STATS -->
+### GitHub
+
+| Metric | Value |
+| :--- | ---: |
+| Followers | **61** |
+| Stars | **319** |
+| Public repos | **35** |
+| Commits (last year) | **2983** |
+| Push events (recent) | **76** |
+| PRs (last year) | **157** |
+| Issues (last year) | **1** |
+| Closed issues (authored) | **4** |
+
+### Top languages
+- **TypeScript**: 39.4%
+- **Python**: 34.9%
+- **C++**: 6.1%
+- **Rust**: 4.2%
+- **CSS**: 3.8%
+- **Shell**: 2.9%
 <!-- END_STATS -->
 
 <h3 align="right">◿</h3>
