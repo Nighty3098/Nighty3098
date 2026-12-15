@@ -104,43 +104,35 @@ def main():
     issues = contrib["totalIssueContributions"]
 
     total_bytes = sum(lang_bytes.values()) or 1
-    top_languages = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)[:6]
-    lang_rows = "\n".join(
-        f"| {lang} | **{(size / total_bytes) * 100:.1f}%** |" for lang, size in top_languages
-    )
+    top_languages = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)[:8]
+    stats_rows = [
+        ("Followers", followers),
+        ("Stars", total_stars),
+        ("Public repos", total_repos),
+        ("Commits (last year)", commits),
+        ("Push events (recent)", recent_pushes),
+        ("PRs (last year)", prs),
+        ("Issues (last year)", issues),
+        ("Closed issues (authored)", closed_issues),
+    ]
+    lang_rows = [(lang, f"{(size / total_bytes) * 100:.1f}%") for lang, size in top_languages]
     if not lang_rows:
-        lang_rows = "| No data | **0.0%** |"
+        lang_rows = [("No data", "0.0%")]
+
+    rows = []
+    for i in range(max(len(stats_rows), len(lang_rows))):
+        metric, value = stats_rows[i] if i < len(stats_rows) else ("", "")
+        lang, share = lang_rows[i] if i < len(lang_rows) else ("", "")
+        value_cell = f"**{value}**" if value != "" else ""
+        share_cell = f"**{share}**" if share else ""
+        rows.append(f"| {metric} | {value_cell} | {lang} | {share_cell} |")
 
     stats_md = f"""<!-- START_STATS -->
-<table border="0" cellspacing="0" cellpadding="0" width="100%">
-<tr>
-<td valign="top" width="50%">
+### GitHub Stats
 
-### GitHub
-
-| Metric | Value |
-| :--- | ---: |
-| Followers | **{followers}** |
-| Stars | **{total_stars}** |
-| Public repos | **{total_repos}** |
-| Commits (last year) | **{commits}** |
-| Push events (recent) | **{recent_pushes}** |
-| PRs (last year) | **{prs}** |
-| Issues (last year) | **{issues}** |
-| Closed issues (authored) | **{closed_issues}** |
-
-</td>
-<td valign="top" width="50%">
-
-### Top languages
-
-| Language | Share |
-| :--- | ---: |
-{lang_rows}
-
-</td>
-</tr>
-</table>
+| Metric | Value | Language | Share |
+| :--- | ---: | :--- | ---: |
+{chr(10).join(rows)}
 <!-- END_STATS -->"""
 
     with open("README.md", "r", encoding="utf-8") as f:
