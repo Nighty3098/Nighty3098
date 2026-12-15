@@ -18,40 +18,18 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 <br />
 
 <!-- START_STATS -->
-<table border="0" cellspacing="0" cellpadding="0" width="100%">
-<tr>
-<td valign="top" width="50%">
+### GitHub Stats
 
-### GitHub
-
-| Metric | Value |
-| :--- | ---: |
-| Followers | **61** |
-| Stars | **320** |
-| Public repos | **35** |
-| Commits (last year) | **2985** |
-| Push events (recent) | **76** |
-| PRs (last year) | **157** |
-| Issues (last year) | **1** |
-| Closed issues (authored) | **4** |
-
-</td>
-<td valign="top" width="50%">
-
-### Top languages
-
-| Language | Share |
-| :--- | ---: |
-| TypeScript | **39.3%** |
-| Python | **34.8%** |
-| C++ | **6.1%** |
-| Rust | **4.1%** |
-| CSS | **3.8%** |
-| Shell | **2.9%** |
-
-</td>
-</tr>
-</table>
+| Metric | Value | Language | Share |
+| :--- | ---: | :--- | ---: |
+| Followers | **61** | TypeScript | **39.3%** |
+| Stars | **320** | Python | **34.8%** |
+| Public repos | **35** | C++ | **6.1%** |
+| Commits (last year) | **2986** | Rust | **4.1%** |
+| Push events (recent) | **76** | CSS | **3.8%** |
+| PRs (last year) | **157** | Shell | **2.9%** |
+| Issues (last year) | **1** | Kotlin | **2.5%** |
+| Closed issues (authored) | **4** | HTML | **1.9%** |
 <!-- END_STATS -->
 
 <h3 align="right">◿</h3>
