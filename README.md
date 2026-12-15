@@ -18,7 +18,7 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 <br />
 
 <!-- START_STATS -->
-<table>
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
 <tr>
 <td valign="top" width="50%">
 
@@ -27,9 +27,9 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 | Metric | Value |
 | :--- | ---: |
 | Followers | **61** |
-| Stars | **319** |
+| Stars | **320** |
 | Public repos | **35** |
-| Commits (last year) | **2984** |
+| Commits (last year) | **2985** |
 | Push events (recent) | **76** |
 | PRs (last year) | **157** |
 | Issues (last year) | **1** |
@@ -42,10 +42,10 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 
 | Language | Share |
 | :--- | ---: |
-| TypeScript | **39.4%** |
-| Python | **34.9%** |
+| TypeScript | **39.3%** |
+| Python | **34.8%** |
 | C++ | **6.1%** |
-| Rust | **4.2%** |
+| Rust | **4.1%** |
 | CSS | **3.8%** |
 | Shell | **2.9%** |
 
