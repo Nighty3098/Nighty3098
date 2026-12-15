@@ -1,11 +1,19 @@
 import os
 import re
-import requests
 from collections import defaultdict
 
-TOKEN = os.environ["STATS_TOKEN"]
-USERNAME = os.environ["GITHUB_ACTOR"]
-HEADERS = {"Authorization": f"Bearer {TOKEN}"}
+import requests
+
+TOKEN = os.environ.get("STATS_TOKEN") or os.environ.get("GITHUB_TOKEN")
+REPO = os.environ.get("GITHUB_REPOSITORY", "Nighty3098/Nighty3098")
+USERNAME = os.environ.get("PROFILE_USERNAME") or REPO.split("/")[0]
+if not TOKEN:
+    raise SystemExit("Missing STATS_TOKEN or GITHUB_TOKEN")
+
+HEADERS = {
+    "Authorization": f"Bearer {TOKEN}",
+    "Accept": "application/vnd.github+json",
+}
 
 QUERY = """
 query($login: String!) {
@@ -35,31 +43,39 @@ query($login: String!) {
 
 def run_graphql(query, variables):
     resp = requests.post(
-        "https://github.com",
+        "https://api.github.com/graphql",
         json={"query": query, "variables": variables},
         headers=HEADERS,
         timeout=30,
     )
     resp.raise_for_status()
-    return resp.json()["data"]["user"]
+    payload = resp.json()
+    if payload.get("errors"):
+        raise RuntimeError(payload["errors"])
+    return payload["data"]["user"]
 
 
 def get_rest_counts(username):
     issues_resp = requests.get(
-        f"https://github.com:{username}+type:issue+is:closed",
+        "https://api.github.com/search/issues",
+        params={"q": f"author:{username} type:issue is:closed", "per_page": 1},
         headers=HEADERS,
         timeout=30,
-    ).json()
-    closed_issues = issues_resp.get("total_count", 0)
-
-    events_resp = requests.get(
-        f"https://github.com{username}/events/public?per_page=100",
-        headers=HEADERS,
-        timeout=30,
-    ).json()
-    pushes = sum(
-        1 for e in events_resp if isinstance(e, dict) and e.get("type") == "PushEvent"
     )
+    issues_resp.raise_for_status()
+    closed_issues = issues_resp.json().get("total_count", 0)
+
+    pushes = 0
+    events_resp = requests.get(
+        f"https://api.github.com/users/{username}/events/public",
+        params={"per_page": 100},
+        headers=HEADERS,
+        timeout=30,
+    )
+    if events_resp.ok:
+        events = events_resp.json()
+        if isinstance(events, list):
+            pushes = sum(1 for e in events if isinstance(e, dict) and e.get("type") == "PushEvent")
 
     return closed_issues, pushes
 
@@ -74,47 +90,51 @@ def main():
 
     total_stars = 0
     lang_bytes = defaultdict(int)
-
     for repo in repos_data["nodes"]:
-        total_stars += repo["stargazerCount"]
-        for edge in repo["languages"]["edges"]:
-            lang_bytes[edge["node"]["name"]] += edge["size"]
+        total_stars += repo.get("stargazerCount", 0)
+        for edge in repo.get("languages", {}).get("edges", []):
+            name = edge.get("node", {}).get("name")
+            size = edge.get("size", 0)
+            if name:
+                lang_bytes[name] += size
 
     contrib = user_data["contributionsCollection"]
     commits = contrib["totalCommitContributions"]
     prs = contrib["totalPullRequestContributions"]
+    issues = contrib["totalIssueContributions"]
 
     total_bytes = sum(lang_bytes.values()) or 1
     top_languages = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)[:6]
-
-    lang_lines = []
-    for lang, size in top_languages:
-        pct = (size / total_bytes) * 100
-        lang_lines.append(f"- **{lang}**: {pct:.1f}%")
+    lang_lines = [f"- **{lang}**: {(size / total_bytes) * 100:.1f}%" for lang, size in top_languages]
+    if not lang_lines:
+        lang_lines = ["- No language data"]
 
     stats_md = f"""<!-- START_STATS -->
 ### GitHub
 
-| :--- | :--- |
-| 👥 Subs | **{followers}** |
-| ⭐ Stars | **{total_stars}** |
-| 📦 Repos | **{total_repos}** |
-| 💻 Commits (last year) | **{commits}** |
-| 🚀 Pushes (90 days) | **{recent_pushes}** |
-| 🔀 PRs (last year) | **{prs}** |
-| ✅ Closed Issues | **{closed_issues}** |
+| Metric | Value |
+| :--- | ---: |
+| Followers | **{followers}** |
+| Stars | **{total_stars}** |
+| Public repos | **{total_repos}** |
+| Commits (last year) | **{commits}** |
+| Push events (recent) | **{recent_pushes}** |
+| PRs (last year) | **{prs}** |
+| Issues (last year) | **{issues}** |
+| Closed issues (authored) | **{closed_issues}** |
 
-### 🛠 Top Langs:
+### Top languages
 {chr(10).join(lang_lines)}
 <!-- END_STATS -->"""
 
     with open("README.md", "r", encoding="utf-8") as f:
         readme = f.read()
 
-    updated_readme = re.sub(
-        r"<!-- START_STATS -->.*?<!-- END_STATS -->", stats_md, readme, flags=re.DOTALL
-    )
+    pattern = r"<!-- START_STATS -->.*?<!-- END_STATS -->"
+    if not re.search(pattern, readme, flags=re.DOTALL):
+        raise SystemExit("README.md missing START_STATS/END_STATS markers")
 
+    updated_readme = re.sub(pattern, stats_md, readme, flags=re.DOTALL)
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(updated_readme)
 
