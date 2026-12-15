@@ -112,7 +112,7 @@ def main():
         lang_rows = "| No data | **0.0%** |"
 
     stats_md = f"""<!-- START_STATS -->
-<table>
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
 <tr>
 <td valign="top" width="50%">
 
