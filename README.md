@@ -16,12 +16,10 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 </samp>
 </p>
 <br />
-<details>
-<img src="https://pretty-profile.vercel.app/api/github-stats?username=Nighty3098&theme=anime&hide_avatar=true&show=stars,followers,following,issues,commits" width="90%" />
-<br /><br />
-<img src="https://pretty-profile.vercel.app/api/github-stats?username=Nighty3098&theme=anime&langs=true" width="90%" />
-</details>
-  
+
+<!-- START_STATS -->
+<!-- END_STATS -->
+
 <h3 align="right">◿</h3>
 </div>
 <br/>
