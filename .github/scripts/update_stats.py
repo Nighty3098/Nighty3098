@@ -123,15 +123,19 @@ def main():
     for i in range(max(len(stats_rows), len(lang_rows))):
         metric, value = stats_rows[i] if i < len(stats_rows) else ("", "")
         lang, share = lang_rows[i] if i < len(lang_rows) else ("", "")
-        value_cell = f"**{value}**" if value != "" else ""
-        share_cell = f"**{share}**" if share else ""
-        rows.append(f"| {metric} | {value_cell} | {lang} | {share_cell} |")
+        value_cell = f"<strong>{value}</strong>" if value != "" else ""
+        share_cell = f"<strong>{share}</strong>" if share else ""
+        rows.append(
+            f"<tr><td>{metric}</td><td align=\"right\">{value_cell}</td>"
+            f"<td>{lang}</td><td align=\"right\">{share_cell}</td></tr>"
+        )
 
     stats_md = f"""<!-- START_STATS -->
 ### GitHub Stats
 
-| :--- | ---: | :--- | ---: |
+<table>
 {chr(10).join(rows)}
+</table>
 <!-- END_STATS -->"""
 
     with open("README.md", "r", encoding="utf-8") as f:
