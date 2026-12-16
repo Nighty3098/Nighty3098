@@ -22,11 +22,11 @@ GitHub Stats
 
 <table>
 <tr><td align="left">Followers</td><td align="right"><strong>61</strong></td><td align="left">TypeScript</td><td align="right"><strong>40.7%</strong></td></tr>
-<tr><td align="left">Stars</td><td align="right"><strong>321</strong></td><td align="left">Python</td><td align="right"><strong>36.1%</strong></td></tr>
+<tr><td align="left">Stars</td><td align="right"><strong>322</strong></td><td align="left">Python</td><td align="right"><strong>35.9%</strong></td></tr>
 <tr><td align="left">Public repos</td><td align="right"><strong>34</strong></td><td align="left">C++</td><td align="right"><strong>6.3%</strong></td></tr>
-<tr><td align="left">Commits (last year)</td><td align="right"><strong>2962</strong></td><td align="left">CSS</td><td align="right"><strong>3.9%</strong></td></tr>
-<tr><td align="left">Push events (recent)</td><td align="right"><strong>73</strong></td><td align="left">Shell</td><td align="right"><strong>3.0%</strong></td></tr>
-<tr><td align="left">PRs (last year)</td><td align="right"><strong>157</strong></td><td align="left">Kotlin</td><td align="right"><strong>2.6%</strong></td></tr>
+<tr><td align="left">Commits (last year)</td><td align="right"><strong>2973</strong></td><td align="left">CSS</td><td align="right"><strong>3.9%</strong></td></tr>
+<tr><td align="left">Push events (recent)</td><td align="right"><strong>68</strong></td><td align="left">Shell</td><td align="right"><strong>3.0%</strong></td></tr>
+<tr><td align="left">PRs (last year)</td><td align="right"><strong>159</strong></td><td align="left">Kotlin</td><td align="right"><strong>2.6%</strong></td></tr>
 <tr><td align="left">Issues (last year)</td><td align="right"><strong>1</strong></td><td align="left">HTML</td><td align="right"><strong>1.9%</strong></td></tr>
 <tr><td align="left">Closed issues (authored)</td><td align="right"><strong>4</strong></td><td align="left">C</td><td align="right"><strong>1.9%</strong></td></tr>
 </table>
