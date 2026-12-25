@@ -21,11 +21,11 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 GitHub Stats
 
 <table>
-<tr><td align="left">Followers</td><td align="right"><strong>59</strong></td><td align="left">TypeScript</td><td align="right"><strong>41.0%</strong></td></tr>
-<tr><td align="left">Stars</td><td align="right"><strong>364</strong></td><td align="left">Python</td><td align="right"><strong>35.7%</strong></td></tr>
-<tr><td align="left">Public repos</td><td align="right"><strong>35</strong></td><td align="left">C++</td><td align="right"><strong>6.2%</strong></td></tr>
-<tr><td align="left">Commits (last year)</td><td align="right"><strong>3045</strong></td><td align="left">CSS</td><td align="right"><strong>3.9%</strong></td></tr>
-<tr><td align="left">Push events (recent)</td><td align="right"><strong>84</strong></td><td align="left">Shell</td><td align="right"><strong>3.0%</strong></td></tr>
+<tr><td align="left">Followers</td><td align="right"><strong>60</strong></td><td align="left">TypeScript</td><td align="right"><strong>41.0%</strong></td></tr>
+<tr><td align="left">Stars</td><td align="right"><strong>373</strong></td><td align="left">Python</td><td align="right"><strong>35.6%</strong></td></tr>
+<tr><td align="left">Public repos</td><td align="right"><strong>35</strong></td><td align="left">C++</td><td align="right"><strong>6.3%</strong></td></tr>
+<tr><td align="left">Commits (last year)</td><td align="right"><strong>3048</strong></td><td align="left">CSS</td><td align="right"><strong>3.9%</strong></td></tr>
+<tr><td align="left">Push events (recent)</td><td align="right"><strong>85</strong></td><td align="left">Shell</td><td align="right"><strong>3.0%</strong></td></tr>
 <tr><td align="left">PRs (last year)</td><td align="right"><strong>159</strong></td><td align="left">Kotlin</td><td align="right"><strong>2.5%</strong></td></tr>
 <tr><td align="left">Issues (last year)</td><td align="right"><strong>1</strong></td><td align="left">HTML</td><td align="right"><strong>1.9%</strong></td></tr>
 <tr><td align="left">Closed issues (authored)</td><td align="right"><strong>4</strong></td><td align="left">C</td><td align="right"><strong>1.9%</strong></td></tr>
