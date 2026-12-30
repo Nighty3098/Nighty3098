@@ -21,14 +21,14 @@ I am Artem, a full-stack developer and freelancer from Novosibirsk.<br/><br />
 GitHub Stats
 
 <table>
-<tr><td align="left">Followers</td><td align="right"><strong>64</strong></td><td align="left">TypeScript</td><td align="right"><strong>41.6%</strong></td></tr>
-<tr><td align="left">Stars</td><td align="right"><strong>400</strong></td><td align="left">Python</td><td align="right"><strong>35.8%</strong></td></tr>
-<tr><td align="left">Public repos</td><td align="right"><strong>36</strong></td><td align="left">C++</td><td align="right"><strong>6.0%</strong></td></tr>
-<tr><td align="left">Commits (last year)</td><td align="right"><strong>3052</strong></td><td align="left">CSS</td><td align="right"><strong>3.7%</strong></td></tr>
-<tr><td align="left">Push events (recent)</td><td align="right"><strong>68</strong></td><td align="left">Kotlin</td><td align="right"><strong>2.9%</strong></td></tr>
-<tr><td align="left">PRs (last year)</td><td align="right"><strong>159</strong></td><td align="left">Shell</td><td align="right"><strong>2.8%</strong></td></tr>
-<tr><td align="left">Issues (last year)</td><td align="right"><strong>1</strong></td><td align="left">HTML</td><td align="right"><strong>1.8%</strong></td></tr>
-<tr><td align="left">Closed issues (authored)</td><td align="right"><strong>4</strong></td><td align="left">C</td><td align="right"><strong>1.8%</strong></td></tr>
+<tr><td align="left">Followers</td><td align="right"><strong>65</strong></td><td align="left">TypeScript</td><td align="right"><strong>40.1%</strong></td></tr>
+<tr><td align="left">Stars</td><td align="right"><strong>402</strong></td><td align="left">Python</td><td align="right"><strong>38.1%</strong></td></tr>
+<tr><td align="left">Public repos</td><td align="right"><strong>36</strong></td><td align="left">C++</td><td align="right"><strong>5.7%</strong></td></tr>
+<tr><td align="left">Commits (last year)</td><td align="right"><strong>3061</strong></td><td align="left">CSS</td><td align="right"><strong>3.6%</strong></td></tr>
+<tr><td align="left">Push events (recent)</td><td align="right"><strong>64</strong></td><td align="left">Kotlin</td><td align="right"><strong>2.8%</strong></td></tr>
+<tr><td align="left">PRs (last year)</td><td align="right"><strong>161</strong></td><td align="left">Shell</td><td align="right"><strong>2.7%</strong></td></tr>
+<tr><td align="left">Issues (last year)</td><td align="right"><strong>1</strong></td><td align="left">HTML</td><td align="right"><strong>1.7%</strong></td></tr>
+<tr><td align="left">Closed issues (authored)</td><td align="right"><strong>4</strong></td><td align="left">C</td><td align="right"><strong>1.7%</strong></td></tr>
 </table>
 <!-- END_STATS -->
 
