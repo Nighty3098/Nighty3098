@@ -22,7 +22,7 @@ GitHub Stats
 
 <table>
 <tr><td align="left">Followers</td><td align="right"><strong>65</strong></td><td align="left">TypeScript</td><td align="right"><strong>40.1%</strong></td></tr>
-<tr><td align="left">Stars</td><td align="right"><strong>404</strong></td><td align="left">Python</td><td align="right"><strong>38.1%</strong></td></tr>
+<tr><td align="left">Stars</td><td align="right"><strong>409</strong></td><td align="left">Python</td><td align="right"><strong>38.1%</strong></td></tr>
 <tr><td align="left">Public repos</td><td align="right"><strong>36</strong></td><td align="left">C++</td><td align="right"><strong>5.7%</strong></td></tr>
 <tr><td align="left">Commits (last year)</td><td align="right"><strong>3061</strong></td><td align="left">CSS</td><td align="right"><strong>3.6%</strong></td></tr>
 <tr><td align="left">Push events (recent)</td><td align="right"><strong>64</strong></td><td align="left">Kotlin</td><td align="right"><strong>2.8%</strong></td></tr>
